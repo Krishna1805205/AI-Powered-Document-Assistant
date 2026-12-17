@@ -1,4 +1,5 @@
-# AI Document Intelligence Platform
+# AI POWERED DOCUMENT ASSISTANT
+
 
 > Turn long documents into searchable, question-answering knowledge using a local RAG stack built with React, Node.js, PostgreSQL, and AI models.
 [![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white)](frontend/)
@@ -42,22 +43,6 @@ This app lets you:
 2. The backend parses the file and creates embeddings.
 3. The app retrieves the most relevant passages.
 4. The model answers with references grounded in the source material.
-
-## Demo
-
-This project includes a working UI and example document flows. The screenshots below show the app in action.
-
-![AI Document Intelligence demo](docs/images/app-demo-final.png)
-
-![Upload document and ask a question](docs/images/app-upload.png)
-
-### Question flow walkthrough
-
-![Question flow 1](docs/images/question%20flow1.png)
-![Question flow 2](docs/images/question%20flow2.png)
-![Question flow 3](docs/images/question%20flow3.png)
-![Question flow 4](docs/images/question%20flow4.png)
-
 ## Features
 
 - Upload PDF, DOCX, DOC, and TXT files
